@@ -1,0 +1,29 @@
+/* --- Глобальные стили --- */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #14141e; /* Фон страницы */
+  color: #fff; /* Цвет текста по умолчанию */
+  font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+  overflow-x: hidden; /* Чтобы не было горизонтальной прокрутки */
+}
+
+/* Убираем стандартные стили ссылок, кнопок и инпутов */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
